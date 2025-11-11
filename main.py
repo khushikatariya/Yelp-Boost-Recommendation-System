@@ -1,5 +1,6 @@
 '''
 Method Description:
+
 After experimenting with different techniques, I have chosen to use weighted hybrid recommendation system to improve RMSE from what I achieved in homework 3.
 Feature engineering is important as a lot of data is available but choosing right attributes is crucial.
 From 'user.json', I have used attributes about user by use of binary encoding or directly used their numerical values.

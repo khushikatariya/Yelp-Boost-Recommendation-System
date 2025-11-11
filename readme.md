@@ -1,4 +1,4 @@
-# Yelp Boost
+# Yelp Boost Recommendation System
 
 Yelp Boost is a weighted hybrid recommendation system designed to predict user ratings for businesses. By leveraging advanced feature engineering and machine learning models, this project aims to achieve a low RMSE (Root Mean Square Error) for accurate predictions.
 
